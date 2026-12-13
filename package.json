@@ -1,0 +1,32 @@
+{
+  "dependencies": {
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "esbuild": "^0.28.2",
+    "lucide": "^1.91.0",
+    "playwright": "^1.66.0",
+    "three": "^0.178.0"
+  },
+  "name": "tideshift",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node build.js",
+    "test": "node --test tests/*.test.js",
+    "start": "node serve.js",
+    "test:audio": "node tests/audio.js",
+    "test:interaction": "node tests/interaction.js",
+    "test:scenes": "node tests/scenes.js",
+    "test:matrix": "node tests/matrix.js",
+    "test:endurance": "node tests/endurance.js",
+    "check": "npm run build && npm test && npm run test:audio && npm run test:interaction && npm run test:scenes",
+    "pages": "npm run build && node tools/capture.js && node tools/demo.js"
+  },
+  "private": true,
+  "license": "MIT",
+  "description": "Tideshift · 潮汐行动，一款离线可玩的 3v3 单机网页竞技游戏",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Beicag/tideshift.git"
+  },
+  "homepage": "https://beicag.github.io/tideshift/"
+}

@@ -1,0 +1,43 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>潮汐行动 · TIDESHIFT</title><meta name="theme-color" content="#04192e"><link rel="icon" href="data:,"><style>/*style*/</style></head>
+<body data-view="home">
+<div id="cover"><img id="poster" alt="" src="data:image/png;base64,@art"></div>
+<canvas id="world" aria-label="湾区码头 3D 赛场"></canvas>
+<div id="boot" hidden><h2>正在进入赛场</h2><span>PIER 07</span><div class="loadbar"></div></div>
+<main id="home">
+<header>
+<div class="brand"><svg width="49" height="37" viewBox="0 0 60 44" fill="currentColor" aria-hidden="true"><path d="M3 14 17 2H60L49 14H38L14 42H1l23-28z"/><path fill="#43e7fc" d="M23 42 42 20h13L36 42z"/></svg>TIDESHIFT</div>
+<nav><button class="square" data-act="audio" aria-label="静音" title="静音"><i data-lucide="volume-2"></i></button><button class="square" data-act="full" aria-label="进入全屏" title="进入全屏"><i data-lucide="maximize"></i></button><button class="square" data-act="settings" aria-label="游戏设置" title="游戏设置"><i data-lucide="settings"></i></button></nav>
+</header>
+<section class="hero">
+<h1>@title</h1>
+<div class="specs"><span><i data-lucide="users-round"></i><b>3V3</b>· 团队竞技</span><em></em><span><i data-lucide="timer"></i>3 分钟</span><em></em><span><i data-lucide="bot"></i>单机</span></div>
+<div class="setup">
+<div id="level" role="radiogroup" aria-label="对手难度">
+<label><input type="radio" name="difficulty" value="normal" aria-label="标准难度，熟悉赛场节奏"><span class="mode"><i class="rank" aria-hidden="true"><i></i><i></i><i></i></i><span>标准<small>熟悉赛场节奏</small></span><i data-lucide="check"></i></span></label>
+<label><input type="radio" name="difficulty" value="hard" aria-label="进阶难度，对手反应更快"><span class="mode"><i class="rank" aria-hidden="true"><i></i><i></i><i></i></i><span>进阶<small>对手反应更快</small></span><i data-lucide="check"></i></span></label>
+</div>
+<div class="actions">
+<button class="primary" id="start" data-act="start"><i data-lucide="play" fill="currentColor"></i>开始对战 <kbd>ENTER</kbd></button>
+</div>
+</div>
+<p class="mobile">请在电脑浏览器中用键盘和鼠标游玩</p>
+</section>
+<footer><div class="extras"><button data-act="guide"><i data-lucide="keyboard"></i>操作指南</button><em></em><button data-act="history"><i data-lucide="trophy"></i>个人战绩</button></div>
+<button class="map" data-act="map" aria-label="查看湾区码头赛场"><img id="mapimg" alt="" hidden><div><small>PIER 07</small><strong>湾区码头</strong><span class="tour">预览赛场 <i data-lucide="arrow-right"></i></span></div><i data-lucide="scan"></i></button></footer>
+</main>
+<section id="watch" hidden><h2>湾区码头 <small>PIER 07</small></h2><button data-act="home" class="secondary"><i data-lucide="arrow-left"></i>返回大厅</button></section>
+<section id="hud" hidden>
+<div id="teams"><div class="ticks" aria-hidden="true"><i id="timeFill"></i></div><div class="side"><span>◆ &nbsp;我方</span><b id="blue">0</b></div><div class="clock"><strong id="clock">03:00</strong><small id="clockLabel">团队竞技</small></div><div class="side red"><b id="red">0</b><span>对方 &nbsp;▲</span></div></div>
+<canvas id="radar" width="300" height="300" aria-label="自己和队友的位置"></canvas>
+<div id="pips"></div><div id="feed"></div>
+<div id="reticle"></div><div id="hit" hidden>╳</div>
+<div id="credit" hidden></div><div id="returning" hidden></div>
+<div id="personal"><i data-lucide="crosshair"></i><span>个人得分</span> <b id="points">0</b></div>
+<div id="pausekey"><kbd>ESC</kbd> 暂停</div><div id="tips"></div><div id="stats" hidden></div>
+<div id="board" hidden></div><div id="flash"></div>
+</section>
+<section id="overlay" hidden><article id="panel" role="dialog" aria-modal="true" tabindex="-1" aria-labelledby="dialogTitle"></article></section>
+<div id="toast" role="status" hidden></div>
+<section id="fault" hidden><h2>暂时无法进入赛场</h2><p>请重新打开完整的游戏文件。</p><button onclick="location.reload()">重新加载</button></section>
+<script>window.setTimeout(()=>{if(!window.readyUI)document.getElementById('fault').hidden=false},4000)</script>
+<script>/*logic*/</script><!--licenses--></body></html>

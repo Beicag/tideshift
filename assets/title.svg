@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 108" aria-label="潮汐行动" role="img">
+<defs>
+ <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".63" stop-color="#fbfeff"/><stop offset="1" stop-color="#c9e5f3"/></linearGradient>
+ <path id="water" d="M0 2l21 6v15L0 16zm-1 27 21 6v15L-1 43zm2 36 18-11-4 31-19 17z"/>
+</defs>
+<g fill="url(#metal)" transform="translate(25,3) skewX(-12)">
+ <use href="#water"/>
+ <path d="M24 7h13V0h15v7h13v12H52v5h12v38H52v5h12v12H52v20H37V79H21l3-12h13v-5H24V24h13v-5H24zM37 34v5h14v-5zm0 13v5h14v-5z" fill-rule="evenodd"/>
+ <path fill-rule="evenodd" d="M68 3h37v88l-7 8H82l-2-13h11V65H80l-4 34H60l8-45zM81 15v13h10V15zm0 25v13h10V40z"/>
+ <g transform="translate(114)"><use href="#water"/><path d="M41 0h18l-6 14h48v12c-2 38-32 66-84 74l5-17c21-4 36-12 45-22L42 44l8-12 27 16q5-9 6-20H46L36 47H19z"/></g>
+ <path d="M245 1h19l-22 29h-22zm1 29h19l-16 23v46h-18V72h-15zM270 5h53v15h-53zm-6 30h64v15h-13v42l-8 7h-29l-3-15h22V50h-33z"/>
+ <path d="M338 6h41v15h-41zM332 33h51v14h-21l-13 31 21-3-4-18h14l6 30-57 9 1-16 15-33h-13zM394 0h16v16h25v75l-8 8h-26l-2-14h20V31h-10q-1 40-11 68h-17q11-26 12-68h-10V16h11z"/>
+</g>
+</svg>

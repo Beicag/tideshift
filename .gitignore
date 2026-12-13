@@ -1,0 +1,8 @@
+node_modules/
+dist/
+docs/proof/
+.DS_Store
+*.tmp
+*.log
+.env
+.env.*
